@@ -1,0 +1,5 @@
+Destination: 5
+Transport: bus
+Distance: 200 km
+Travelers: 2
+Total Cost: ₹2000.00
